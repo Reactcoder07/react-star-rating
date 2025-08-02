@@ -2,7 +2,7 @@
 
 A simple and interactive star rating component built with React.js. Allows users to hover and click to rate from 1 to 5 stars, with real-time UI feedback.
 
-![screenshot](./screenshot.png) <!-- Optional if you add an image -->
+![screenshot](./Screenshot.png) <!-- Optional if you add an image -->
 
 ---
 
@@ -20,4 +20,5 @@ A simple and interactive star rating component built with React.js. Allows users
 Live demo coming soon...  
 
 📝 License
+
 MIT License © reactcoder7
